@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,12316,a=>{a.q("/villa-savoye/_next/static/media/maplibre-gl.2w8zsf4sni0rp.css")}]);

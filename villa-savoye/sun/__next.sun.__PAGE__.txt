@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/villa-savoye/_next/static/chunks/2lk69sec-u2k_.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/villa-savoye/_next/static/chunks/01qwo-az4qb1r.js"
+b:"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js"
+c:"/villa-savoye/_next/static/chunks/35twi8l6utw2v.js"
+d:"/villa-savoye/_next/static/chunks/301b5wcyvhpwm.js"
+e:I[22016,["$3","$a","$b","$c","$d"],""]
+f:I[20614,["$3","$a","$b","$c","$d"],"SunStudy"]
+15:"ViewportBoundary"
+16:I[97367,["$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3"],"$17"]
+19:"$Sreact.suspense"
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"frame border-b border-line pb-8 pt-10 md:pt-14","children":["$","div",null,{"className":"grid gap-6 md:grid-cols-12","children":[["$","div",null,{"className":"md:col-span-8","children":[["$","p",null,{"className":"label","children":["Chapter ","04"," · ",["$","span",null,{"lang":"fr","children":"Soleil et lumière"}]]}],["$","h1",null,{"className":"display mt-3 text-[clamp(2.6rem,6vw,5rem)]","children":"Sun & daylight"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-right text-xl text-ink-2 md:text-left","style":{"textAlign":"start"},"children":"الشمس والإضاءة الطبيعية"}]]}],["$","div",null,{"className":"self-end text-[0.95rem] leading-relaxed text-ink-2 md:col-span-4","children":[["$","p",null,{"children":"Astronomical sun position for Poissy, shadows on the model, facade exposure and a qualitative daylight study."}],"$undefined"]}]]}]}],["$","section",null,{"className":"frame py-10","children":[["$","div",null,{"className":"mb-8 grid gap-4 md:grid-cols-3","children":[["$","div",null,{"className":"border-l-2 px-4 py-3 text-sm border-accent bg-accent-soft/30 text-ink","children":[["$","strong",null,{"children":"Astronomy, not weather."}]," Positions, sunrise and sunset are computed for a clear sky. Clouds, haze and the actual hours of sunshine in Poissy are not modelled; no climate data are used."]}],["$","div",null,{"className":"border-l-2 px-4 py-3 text-sm border-accent bg-accent-soft/30 text-ink","children":[["$","strong",null,{"children":"Not a daylight simulation."}]," Shadows are cast by a schematic model ",["$","abbr",null,{"title":"Evidence F — Approximate / reconstructed geometry: Geometry rebuilt from cited dimensions and plans with stated tolerance (typically ±0.2–0.5 m). Schematic, not a construction document.","className":"inline-flex h-[1.15rem] min-w-[1.15rem] select-none items-center justify-center px-1 align-[0.1em] font-mono text-[0.65rem] font-medium no-underline bg-accent-text text-sheet ","children":"F"}]," on flat ground; trees and neighbouring buildings are absent. No illuminance or lux values are given anywhere on this site."]}],["$","div",null,{"className":"border-l-2 px-4 py-3 text-sm border-concrete bg-limestone/40 text-ink-2","children":[["$","strong",null,{"children":"Method."}]," NOAA solar-position equations after Meeus ",["$","span",null,{"className":"whitespace-nowrap font-mono text-[0.68rem] text-muted","children":["[",[["$","span","NOAA",{"children":[false,["$","$Le",null,{"href":"/sources/#NOAA","className":"hover:text-accent-text","title":"NOAA Global Monitoring Laboratory, Solar Calculation Details (NOAA Solar Calculator, after Meeus)","children":"NOAA"}]]}],["$","span","MEEUS",{"children":["; ",["$","$Le",null,{"href":"/sources/#MEEUS","className":"hover:text-accent-text","title":"Meeus, Jean, Astronomical Algorithms (2nd ed.)","children":"MEEUS"}]]}]],"","]"]}],", checked in automated tests against the NREL SPA reference case ",["$","span",null,{"className":"whitespace-nowrap font-mono text-[0.68rem] text-muted","children":["[",[["$","span","NREL-SPA",{"children":[false,["$","$Le",null,{"href":"/sources/#NREL-SPA","className":"hover:text-accent-text","title":"Reda, I. & Andreas, A., Solar Position Algorithm for Solar Radiation Applications (NREL/TP-560-34302)","children":"NREL-SPA"}]]}]],"","]"]}]," and against an independent library over a full year (differences below 0.02°). Time zones from the IANA database"," ",["$","span",null,{"className":"whitespace-nowrap font-mono text-[0.68rem] text-muted","children":["[",[["$","span","IANA-TZ",{"children":[false,["$","$Le",null,{"href":"/sources/#IANA-TZ","className":"hover:text-accent-text","title":"IANA, Time Zone Database — Europe/Paris","children":"IANA-TZ"}]]}]],"","]"]}],"."]}]]}],["$","$Lf",null,{}]]}]],[["$","script","script-0",{"src":"/villa-savoye/_next/static/chunks/01qwo-az4qb1r.js","async":true}],"$L10","$L11","$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+1:[["children",{"s":"sun","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3efe7"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sun & daylight · Villa Savoye study"}],["$","meta","1",{"name":"description","content":"Astronomical sun position for Poissy, shadows on the model, facade exposure and a qualitative daylight study."}],["$","meta","2",{"name":"author","content":"Bando Abdelkader Naïl"}],["$","meta","3",{"name":"robots","content":"index, follow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"esT89woRllIueHDh3pAYh"}
+1c:I[97367,["$3"],"OutletBoundary"]
+10:["$","script","script-1",{"src":"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js","async":true}]
+11:["$","script","script-2",{"src":"/villa-savoye/_next/static/chunks/35twi8l6utw2v.js","async":true}]
+12:["$","script","script-3",{"src":"/villa-savoye/_next/static/chunks/301b5wcyvhpwm.js","async":true}]
+13:["$","$L1c",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+8:300
+1d:null
+8:C
+6:"$undefined"
+1a:"$undefined"
+14:"$undefined"

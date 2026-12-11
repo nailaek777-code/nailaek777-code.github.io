@@ -1,0 +1,24 @@
+2:"$Sreact.fragment"
+3:"/villa-savoye/_next/static/chunks/2lk69sec-u2k_.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"frame py-24","children":[["$","p",null,{"className":"label","children":"404"}],["$","h1",null,{"className":"display mt-3 text-5xl","children":"Page not found"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-xl text-ink-2","style":{"textAlign":"start"},"children":"الصفحة غير موجودة"}],["$","p",null,{"className":"mt-6 text-ink-2","children":["$","$La",null,{"href":"/","className":"underline underline-offset-4","children":"Back to the study →"}]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3efe7"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Villa Savoye — Interactive Architectural Study"}],["$","meta","1",{"name":"description","content":"An evidence-tagged, interactive study of Le Corbusier and Pierre Jeanneret's Villa Savoye (Poissy, 1928–31): GIS, drawings, 3D model, solar geometry, Five Points, promenade, structure and sources. Student research by Bando Abdelkader Naïl."}],["$","meta","2",{"name":"author","content":"Bando Abdelkader Naïl"}],["$","meta","3",{"name":"robots","content":"index, follow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$8"}},"u":"$@14","b":"esT89woRllIueHDh3pAYh"}
+d:null
+14:true
+8:300
+8:C
+6:"$undefined"
+13:"$undefined"
+e:"$undefined"

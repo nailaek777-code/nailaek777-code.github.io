@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/villa-savoye/_next/static/chunks/2lk69sec-u2k_.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/villa-savoye/_next/static/chunks/23fk-l7rxrmi4.js"
+b:I[23885,["$3","$a"],"GlossaryTable"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"frame border-b border-line pb-8 pt-10 md:pt-14","children":["$","div",null,{"className":"grid gap-6 md:grid-cols-12","children":[["$","div",null,{"className":"md:col-span-8","children":[["$","p",null,{"className":"label","children":["Chapter ","10"," · ",["$","span",null,{"lang":"fr","children":"Glossaire"}]]}],["$","h1",null,{"className":"display mt-3 text-[clamp(2.6rem,6vw,5rem)]","children":"Glossary"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-right text-xl text-ink-2 md:text-left","style":{"textAlign":"start"},"children":"المصطلحات"}]]}],["$","div",null,{"className":"self-end text-[0.95rem] leading-relaxed text-ink-2 md:col-span-4","children":[["$","p",null,{"children":"Key terms in Arabic, English and French."}],["$","p",null,{"className":"mt-3 text-sm","children":"Arabic terms follow common usage in architecture schools; where several words are in use, the alternative is given in brackets."}]]}]]}]}],["$","section",null,{"className":"frame py-10","children":["$","$Lb",null,{}]}]],[["$","script","script-0",{"src":"/villa-savoye/_next/static/chunks/23fk-l7rxrmi4.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"glossary","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3efe7"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Glossary · Villa Savoye study"}],["$","meta","1",{"name":"description","content":"Key terms in Arabic, English and French."}],["$","meta","2",{"name":"author","content":"Bando Abdelkader Naïl"}],["$","meta","3",{"name":"robots","content":"index, follow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"u":"$@15","b":"esT89woRllIueHDh3pAYh"}
+e:null
+15:true
+8:300
+8:C
+6:"$undefined"
+14:"$undefined"
+f:"$undefined"

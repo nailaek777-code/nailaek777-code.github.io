@@ -1,0 +1,4 @@
+:HL["/villa-savoye/_next/static/chunks/1nymf35c0gylm.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"esT89woRllIueHDh3pAYh","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

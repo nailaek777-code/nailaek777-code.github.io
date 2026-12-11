@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/villa-savoye/_next/static/chunks/2lk69sec-u2k_.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/villa-savoye/_next/static/chunks/416gi96r8q222.js"
+b:"/villa-savoye/_next/static/chunks/301b5wcyvhpwm.js"
+c:"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js"
+d:I[60432,["$3","$a","$b","$c"],"BoardComposer"]
+e:I[97367,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"frame border-b border-line pb-8 pt-10 md:pt-14","children":["$","div",null,{"className":"grid gap-6 md:grid-cols-12","children":[["$","div",null,{"className":"md:col-span-8","children":[["$","p",null,{"className":"label","children":["Chapter ","12"," · ",["$","span",null,{"lang":"fr","children":"Planches et export"}]]}],["$","h1",null,{"className":"display mt-3 text-[clamp(2.6rem,6vw,5rem)]","children":"Boards & export"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-right text-xl text-ink-2 md:text-left","style":{"textAlign":"start"},"children":"اللوحات والتصدير"}]]}],["$","div",null,{"className":"self-end text-[0.95rem] leading-relaxed text-ink-2 md:col-span-4","children":[["$","p",null,{"children":"Compose A2/A3/A4 presentation boards and export them as PNG or PDF."}],"$undefined"]}]]}]}],["$","section",null,{"className":"frame py-10","children":[["$","div",null,{"className":"border-l-2 px-4 py-3 text-sm border-concrete bg-limestone/40 text-ink-2","children":[["$","strong",null,{"children":"How it works."}]," Collect drawings, maps, diagrams and 3-D views with “+ Board” anywhere on the site, or add drawings from the list. Choose the sheet and the resolution, then export. Everything happens in your browser; nothing is uploaded. Exports report their real size in pixels — there is no upscaling claim beyond what your browser can draw."]}],["$","div",null,{"className":"mt-8","children":["$","$Ld",null,{}]}]]}]],[["$","script","script-0",{"src":"/villa-savoye/_next/static/chunks/416gi96r8q222.js","async":true}],["$","script","script-1",{"src":"/villa-savoye/_next/static/chunks/301b5wcyvhpwm.js","async":true}],["$","script","script-2",{"src":"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+1:[["children",{"s":"boards","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3efe7"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Boards & export · Villa Savoye study"}],["$","meta","1",{"name":"description","content":"Compose A2/A3/A4 presentation boards and export them as PNG or PDF."}],["$","meta","2",{"name":"author","content":"Bando Abdelkader Naïl"}],["$","meta","3",{"name":"robots","content":"index, follow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"esT89woRllIueHDh3pAYh"}
+10:null
+17:true
+8:300
+8:C
+6:"$undefined"
+16:"$undefined"
+11:"$undefined"

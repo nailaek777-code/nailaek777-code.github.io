@@ -1,4 +1,4 @@
-:HL["/villa-savoye/_next/static/chunks/1nymf35c0gylm.css","style"]
+:HL["/villa-savoye/_next/static/chunks/2dnu8xqp-nhsy.css","style"]
 :HL["/villa-savoye/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/villa-savoye/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/villa-savoye/_next/static/media/851a1125fe719f9c-s.p.28v825rc0jjx9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,5 +7,5 @@
 :HL["/villa-savoye/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/villa-savoye/_next/static/media/f44e0976e40b7eea-s.p.1e3bxj0ebt1gg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"promenade","h":64,"c":"$Q2"}]]
-0:{"b":"esT89woRllIueHDh3pAYh","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+1:[["children",{"s":"promenade","h":96,"c":"$Q2"}]]
+0:{"b":"YQ334hCTUaVhuEy4JzIgG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

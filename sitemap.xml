@@ -1,4 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nailaek777-code.github.io/</loc><lastmod>2026-12-11</lastmod></url>
+<url>
+<loc>https://nailaek777-code.github.io/</loc>
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://nailaek777-code.github.io/work/villa-savoye/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://nailaek777-code.github.io/villa-savoye/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>

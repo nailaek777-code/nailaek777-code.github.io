@@ -1,37 +1,29 @@
-1:"$Sreact.fragment"
-2:"/villa-savoye/_next/static/chunks/1bkqb9su33qxf.js"
-3:"/villa-savoye/_next/static/chunks/1ascw_-2_1avs.js"
-4:"/villa-savoye/_next/static/chunks/0offfjpee5357.js"
-5:"/villa-savoye/_next/static/chunks/0ojxd87z2d-dn.js"
-6:"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js"
-7:I[22016,["$2","$3","$4","$5","$6"],""]
-8:I[20531,["$2"],"SiteNav"]
-9:I[39756,["$2"],"default"]
-a:I[37457,["$2"],"default"]
-:HL["/villa-savoye/_next/static/chunks/2dnu8xqp-nhsy.css","style"]
-d:X
-11:X
-11:C
-12:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L13","p":"$@14","v":null,"s":"$d"}}]]
-e:[["children",{"s":"five-points","h":96,"d":{"r":"$Lf","p":"$@10","v":"$11","s":"$d"},"c":"$Q12"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/villa-savoye/_next/static/chunks/2dnu8xqp-nhsy.css","precedence":"next"}],["$","script","script-0",{"src":"/villa-savoye/_next/static/chunks/1bkqb9su33qxf.js","async":true}]],["$","html",null,{"lang":"en","className":"Mkp2uW_variable J8CYsa_variable jXPCDG_variable QoKwca_variable","children":["$","body",null,{"className":"bg-paper text-ink antialiased","children":[["$","a",null,{"href":"#main","className":"skip-link","children":"Skip to content"}],["$","header",null,{"data-site-header":true,"className":"hall sticky top-0 z-40 border-b border-line !bg-[#1b1b19]/92 backdrop-blur","children":["$","div",null,{"className":"frame flex h-[var(--header-h)] items-center justify-between gap-4","children":[["$","$L7",null,{"href":"/","className":"flex min-w-0 items-baseline gap-3","children":[["$","span",null,{"className":"display whitespace-nowrap text-[1.35rem]","children":"Villa Savoye"}],["$","span",null,{"className":"label hidden whitespace-nowrap !text-[var(--color-bronze-text)] sm:inline","children":"Beyond the Five Points"}],["$","span",null,{"lang":"ar","dir":"rtl","className":"hidden text-sm text-muted md:inline","children":"فيلا سافوي"}],["$","span",null,{"className":"label hidden xl:inline","children":"Poissy · 1928–1931"}]]}],["$","$L8",null,{}]]}]}],["$","main",null,{"id":"main","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","section",null,{"className":"frame py-24","children":[["$","p",null,{"className":"label","children":"404"}],["$","h1",null,{"className":"display mt-3 text-5xl","children":"Page not found"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-xl text-ink-2","style":{"textAlign":"start"},"children":"الصفحة غير موجودة"}],["$","p",null,{"className":"mt-6 text-ink-2","children":["$","$L7",null,{"href":"/","className":"underline underline-offset-4","children":"Back to the study →"}]}]]}],[]]}]}],["$","footer",null,{"data-site-footer":true,"className":"hall mt-24 border-t border-line","children":[["$","div",null,{"className":"frame border-b border-line py-12","children":[["$","p",null,{"className":"label !text-[var(--color-bronze-text)]","children":"Villa Savoye — an interactive architectural investigation"}],["$","p",null,{"className":"label mt-6","children":"Research & digital visualization by"}],["$","p",null,{"className":"display mt-2 text-[clamp(2.2rem,5vw,4rem)] leading-none","children":"Bando Abdelkader Naïl"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-1 text-xl","style":{"textAlign":"left"},"children":"باندو عبدالقادر نايل"}],["$","p",null,{"className":"mt-4 text-sm text-ink-2","children":"Architecture student — first year · Amar Telidji University — Laghouat, Algeria"}]]}],["$","div",null,{"className":"frame grid gap-10 py-12 md:grid-cols-12","children":[["$","div",null,{"className":"text-sm text-ink-2 md:col-span-5","children":[["$","p",null,{"className":"label mb-2","children":"How to read it"}],["$","p",null,{"children":"Every number, drawing and statement carries an evidence class: A verified fact, B documented measurement, C calculation, D interpretation, E illustration, F approximate reconstruction."}]]}],["$","div",null,{"className":"text-sm text-ink-2 md:col-span-4","children":[["$","p",null,{"className":"label mb-2","children":"Status of this work"}],["$","p",null,{"children":"An independent student study, not affiliated with the Fondation Le Corbusier, the Centre des monuments nationaux or UNESCO. Drawings and 3-D geometry are schematic reconstructions; every claim carries an evidence class (A–F) and a source."}],["$","p",null,{"className":"mt-2","children":"Prepared with the help of an AI assistant for code and research organisation; facts were checked against the cited sources."}]]}],["$","div",null,{"className":"text-sm md:col-span-3","children":[["$","p",null,{"className":"label mb-2","children":"Data"}],["$","p",null,{"className":"text-ink-2","children":"Map data © OpenStreetMap contributors, Overture Maps Foundation (ODbL). Orthophoto and elevation © IGN (Licence Ouverte 2.0). Land cover © ESA WorldCover (CC BY 4.0)."}],"$Lb"]}]]}]]}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":"$L15","p":"$@16","v":null,"s":"$d"}},"u":"$@17","b":"YQ334hCTUaVhuEy4JzIgG"}
-18:"FivePointsExplorer"
-19:I[73137,["$2","$3","$4","$5","$6"],"$18"]
-1a:I[97367,["$2"],"OutletBoundary"]
-1b:"$Sreact.suspense"
-1d:"ViewportBoundary"
-1e:I[97367,["$2"],"$1d"]
-1f:"MetadataBoundary"
-20:I[97367,["$2"],"$1f"]
-b:["$","p",null,{"className":"mt-3","children":["$","$L7",null,{"className":"underline decoration-line underline-offset-4 hover:decoration-accent","href":"/sources/","children":"Sources, licences & method →"}]}]
-f:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}]
-13:["$","$1","c",{"children":[[["$","header",null,{"className":"hall border-b border-line bg-paper text-ink","children":["$","div",null,{"className":"frame grid gap-6 pb-8 pt-10 md:grid-cols-12 md:pt-14","children":[["$","div",null,{"className":"md:col-span-8","children":[["$","p",null,{"className":"label !text-[var(--color-bronze-text)]","children":["Zone ","11"," · ",["$","span",null,{"lang":"fr","children":"Théorie"}]]}],["$","h1",null,{"className":"display mt-3 text-[clamp(2.6rem,6vw,5rem)]","children":"Architectural theory"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-xl text-ink-2","style":{"textAlign":"start"},"children":"النظرية المعمارية"}]]}],["$","div",null,{"className":"self-end text-[0.95rem] leading-relaxed text-ink-2 md:col-span-4","children":[["$","p",null,{"children":"The Five Points of a new architecture, one room each."}],["$","p",null,{"className":"mt-3 text-sm","children":"Choose a principle: the 3-D model and a generated drawing highlight the elements that carry it, and eight steps explain it — from definition to significance."}]]}]]}]}],["$","div",null,{"className":"hall bg-paper text-ink","children":["$","section",null,{"className":"frame py-8","children":["$","$L19",null,{}]}]}],["$","section",null,{"className":"frame py-10","children":["$","div",null,{"className":"max-w-3xl","children":["$","div",null,{"className":"border-l-2 px-4 py-3 text-sm border-concrete bg-limestone/40 text-ink-2","children":["Which elements belong to which point is itself an interpretation ",["$","strong",null,{"children":"(D)"}],": the tagging used here is stated element by element in the 3-D inspector (zone 01, The building). Several elements serve two points at once — the ribbon band is both “horizontal window” and “free facade”."]}]}]}]],[["$","script","script-0",{"src":"/villa-savoye/_next/static/chunks/1ascw_-2_1avs.js","async":true}],["$","script","script-1",{"src":"/villa-savoye/_next/static/chunks/0offfjpee5357.js","async":true}],["$","script","script-2",{"src":"/villa-savoye/_next/static/chunks/0ojxd87z2d-dn.js","async":true}],["$","script","script-3",{"src":"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
-15:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1b1b19"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Five Points — Architectural theory · Villa Savoye — Beyond the Five Points"}],["$","meta","1",{"name":"description","content":"The Five Points of a new architecture, one room each."}],["$","meta","2",{"name":"author","content":"Bando Abdelkader Naïl"}],["$","meta","3",{"name":"robots","content":"index, follow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-1c:null
-17:true
-d:300
-d:C
-10:"$undefined"
-16:"$undefined"
-14:"$undefined"
-c:"$undefined"
+2:"$Sreact.fragment"
+3:"/villa-savoye/_next/static/chunks/1bkqb9su33qxf.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/villa-savoye/_next/static/chunks/1ascw_-2_1avs.js"
+b:"/villa-savoye/_next/static/chunks/0offfjpee5357.js"
+c:"/villa-savoye/_next/static/chunks/0ojxd87z2d-dn.js"
+d:"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js"
+e:"FivePointsExplorer"
+f:I[73137,["$3","$a","$b","$c","$d"],"$e"]
+10:I[97367,["$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3"],"$16"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"hall border-b border-line bg-paper text-ink","children":["$","div",null,{"className":"frame grid gap-6 pb-8 pt-10 md:grid-cols-12 md:pt-14","children":[["$","div",null,{"className":"md:col-span-8","children":[["$","p",null,{"className":"label !text-[var(--color-bronze-text)]","children":["Zone ","11"," · ",["$","span",null,{"lang":"fr","children":"Théorie"}]]}],["$","h1",null,{"className":"display mt-3 text-[clamp(2.6rem,6vw,5rem)]","children":"Architectural theory"}],["$","p",null,{"lang":"ar","dir":"rtl","className":"mt-2 text-xl text-ink-2","style":{"textAlign":"start"},"children":"النظرية المعمارية"}]]}],["$","div",null,{"className":"self-end text-[0.95rem] leading-relaxed text-ink-2 md:col-span-4","children":[["$","p",null,{"children":"The Five Points of a new architecture, one room each."}],["$","p",null,{"className":"mt-3 text-sm","children":"Choose a principle: the 3-D model and a generated drawing highlight the elements that carry it, and eight steps explain it — from definition to significance."}]]}]]}]}],["$","div",null,{"className":"hall bg-paper text-ink","children":["$","section",null,{"className":"frame py-8","children":["$","$Lf",null,{}]}]}],["$","section",null,{"className":"frame py-10","children":["$","div",null,{"className":"max-w-3xl","children":["$","div",null,{"className":"border-l-2 px-4 py-3 text-sm border-concrete bg-limestone/40 text-ink-2","children":["Which elements belong to which point is itself an interpretation ",["$","strong",null,{"children":"(D)"}],": the tagging used here is stated element by element in the 3-D inspector (zone 01, The building). Several elements serve two points at once — the ribbon band is both “horizontal window” and “free facade”."]}]}]}]],[["$","script","script-0",{"src":"/villa-savoye/_next/static/chunks/1ascw_-2_1avs.js","async":true}],["$","script","script-1",{"src":"/villa-savoye/_next/static/chunks/0offfjpee5357.js","async":true}],["$","script","script-2",{"src":"/villa-savoye/_next/static/chunks/0ojxd87z2d-dn.js","async":true}],["$","script","script-3",{"src":"/villa-savoye/_next/static/chunks/2nyy14am_nyop.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$8"}}]]
+1:[["children",{"s":"five-points","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1b1b19"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Five Points — Architectural theory · Villa Savoye — Beyond the Five Points"}],["$","meta","1",{"name":"description","content":"The Five Points of a new architecture, one room each."}],["$","meta","2",{"name":"author","content":"Bando Abdelkader Naïl"}],["$","meta","3",{"name":"robots","content":"index, follow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"3hDDtL7mVUDpUX-30d0wI"}
+12:null
+19:true
+8:300
+8:C
+6:"$undefined"
+18:"$undefined"
+13:"$undefined"
